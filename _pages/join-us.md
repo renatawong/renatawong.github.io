@@ -59,13 +59,19 @@ If you are interested in pursuing a PhD in one of our research areas, please con
 Scholarship opportunities for foreign applicants:
 
 1. CGU Scholarship.
-If you fit exceptionally well into a current project at the lab, we may be able to offer you the CGU scholarship: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17604](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17604). The portion of the scholarship provided by the advisor will be paid as your RA salary. The total CGU Scholarship amount is NTD 30,000 per month. Scholarship recipients are responsible for covering tuition and fees, accommodation, and other living expenses. 
+* If you fit exceptionally well into a current project at the lab, we may be able to offer you the CGU scholarship: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17604](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17604).
+* The portion of the scholarship provided by the advisor will be paid as your research assistant (RA) salary.
+* The total CGU Scholarship amount is NTD 30,000 per month. Scholarship recipients are responsible for covering tuition and fees, accommodation, and other living expenses. 
 
-3. Taiwan Scholarship Program: [https://taiwanscholarship.moe.gov.tw/web/index.aspx](https://taiwanscholarship.moe.gov.tw/web/index.aspx).
-Applications are accepted only for studies beginning in the fall semester. The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, and a waiver of tuition and fees. 
+3. Taiwan Scholarship Program:
+* Link: [https://taiwanscholarship.moe.gov.tw/web/index.aspx](https://taiwanscholarship.moe.gov.tw/web/index.aspx).
+* Applications are accepted only for studies beginning in the fall semester.
+* The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, and a waiver of tuition and fees. 
 
-5. TaiwanICDF Scholarship: [https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2](https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2).
-This scholarship is available only to nationals of eligible countries. Please check the eligibility requirements on the TaiwanICDF website. The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, a waiver of tuition and fees, and reimbursement of travel expenses to Taiwan.
+5. TaiwanICDF Scholarship:
+* Link: [https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2](https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2).
+* This scholarship is available only to nationals of eligible countries. Please check the eligibility requirements on the TaiwanICDF website.
+* The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, a waiver of tuition and fees, and reimbursement of travel expenses to Taiwan.
 
 Please also check the Notes at the bottom of this page for additional information. 
 
@@ -77,13 +83,20 @@ If you are interested in joining the lab, you are welcome to apply to the CGU ma
 
 Scholarship opportunities for foreign applicants:
 
-1. CGU Scholarship scheme 1: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605). The scholarship consists of a monthly stipend of NTD 6,000, free dormitory accommodation, and a waiver of tuition and fees. 
+1. CGU Scholarship scheme 1:
+* Link: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605).
+* The scholarship consists of a monthly stipend of NTD 6,000, free dormitory accommodation, and a waiver of tuition and fees. 
 
-2. CGU Scholarship scheme 2. We may be able to offer you the supervisor-sponsored CGU scholarship (scheme 2): [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605). The part of the stipend that is provided by the advisor will be your RA salary. The scholarship consists of a monthly stipend of NTD 6,000, free dormitory accommodation, and a waiver of tuition and fees. 
+2. CGU Scholarship scheme 2:
+* Link: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605).
+* The part of the stipend that is provided by the advisor will be your research assistant (RA) salary. The scholarship consists of a monthly stipend of NTD 6,000, free dormitory accommodation, and a waiver of tuition and fees. 
 
-3. Taiwan Scholarship Program: [https://taiwanscholarship.moe.gov.tw/web/index.aspx](https://taiwanscholarship.moe.gov.tw/web/index.aspx). Applications are accepted only for studies beginning in the fall semester. The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, and a waiver of tuition and fees. 
+4. Taiwan Scholarship Program: [https://taiwanscholarship.moe.gov.tw/web/index.aspx](https://taiwanscholarship.moe.gov.tw/web/index.aspx). Applications are accepted only for studies beginning in the fall semester. The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, and a waiver of tuition and fees. 
 
-4. TaiwanICDF Scholarship: [https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2](https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2). This scholarship is available only to nationals of eligible countries. Please check the eligibility requirements on the TaiwanICDF website. The scholarship provides a monthly stipend of NTD 18,000, free dormitory accommodation, a waiver of tuition and fees, and reimbursement of travel expenses to Taiwan.
+5. TaiwanICDF Scholarship:
+* Link: [https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2](https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2).
+* This scholarship is available only to nationals of eligible countries. Please check the eligibility requirements on the TaiwanICDF website.
+* The scholarship provides a monthly stipend of NTD 18,000, free dormitory accommodation, a waiver of tuition and fees, and reimbursement of travel expenses to Taiwan.
 
 Please also check the Notes at the bottom of this page for additional information. 
 
