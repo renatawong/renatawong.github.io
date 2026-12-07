@@ -26,7 +26,7 @@ All positions are carried out within the Department of Artificial Intelligence, 
 
 **Please note**: Due to the high volume of inquiries we receive, we can only respond to messages that align with our current interests and priorities. If you do not hear from us within two weeks, please understand that we are unable to pursue your request. Thank you for your understanding.
 
-Please check the Notes at the bottom of the page as well. 
+**Important eligibility rule**: Under Taiwan visa regulations, applicants from designated countries need a Letter of Guarantee. Our lab cannot provide this letter, so we cannot consider applications from designated countries. See the Notes section below for the official list. 
 
 ---
 
@@ -74,7 +74,7 @@ Scholarship opportunities for foreign applicants:
 * This scholarship is available only to nationals of eligible countries. Please check the eligibility requirements on the TaiwanICDF website.
 * The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, a waiver of tuition and fees, and reimbursement of travel expenses to Taiwan.
 
-Please also check the Notes at the bottom of this page for additional information. 
+
 
 ---
 
@@ -100,7 +100,7 @@ Scholarship opportunities for foreign applicants:
 * This scholarship is available only to nationals of eligible countries. Please check the eligibility requirements on the TaiwanICDF website.
 * The scholarship provides a monthly stipend of NTD 18,000, free dormitory accommodation, a waiver of tuition and fees, and reimbursement of travel expenses to Taiwan.
 
-Please also check the Notes at the bottom of this page for additional information. 
+
 
 ---
 
@@ -131,7 +131,7 @@ Interns will receive funding from the respective agencies. The lab will not prov
 
 Both the IIPP and TEEP programs at our lab are already closed for the year 2026. If you are interested in an internship, please keep an eye open on the IIPP and TEEP portals. 
 
-Please also check the Notes at the bottom of this page for additional information. 
+
 
 ---
 
