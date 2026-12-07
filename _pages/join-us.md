@@ -43,7 +43,7 @@ We are not offering postdoctoral positions at this time.
 
 
 ## Prospective Visegrad-Taiwan Scholarship researchers
-PhD candidates, doctoral researchers, and postdoctoral scholars who are citizens of Poland, Czechia, Slovakia, or Hungary (the Visegrad Four, V4) and are interested in conducting research under the supervision of Prof. Wong are encouraged to apply for the Visegrad–Taiwan Scholarship Program.
+PhD candidates, doctoral researchers, and postdoctoral scholars who are citizens of Poland, Czechia, Slovakia, or Hungary and are interested in conducting research under the supervision of Prof. Wong are encouraged to apply for the Visegrad–Taiwan Scholarship Program.
 
 For details about the program and the application process, please visit: [https://www.visegradfund.org/visegrad-taiwan-scholarships-apply](https://www.visegradfund.org/visegrad-taiwan-scholarships-apply)
 
@@ -67,9 +67,7 @@ Applications are accepted only for studies beginning in the fall semester. The s
 5. TaiwanICDF Scholarship: [https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2](https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2).
 This scholarship is available only to nationals of eligible countries. Please check the eligibility requirements on the TaiwanICDF website. The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, a waiver of tuition and fees, and reimbursement of travel expenses to Taiwan.
 
-Please note that applicants may hold **only one scholarship at a time**.
-
-Please also check whether your country is included in the list of designated countries under Taiwan's immigration regulations (see the Notes at the bottom of this page). Applicants from designated countries are required to submit a Letter of Guarantee as part of their visa application. Please note that our research group is unable to provide such letters. Therefore, if you are from a designated country, we regret that we cannot consider your application. 
+Please also check the Notes at the bottom of this page for additional information. 
 
 ---
 
@@ -87,9 +85,7 @@ Scholarship opportunities for foreign applicants:
 
 4. TaiwanICDF Scholarship: [https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2](https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2). This scholarship is available only to nationals of eligible countries. Please check the eligibility requirements on the TaiwanICDF website. The scholarship provides a monthly stipend of NTD 18,000, free dormitory accommodation, a waiver of tuition and fees, and reimbursement of travel expenses to Taiwan.
 
-Please note that applicants may hold **only one scholarship at a time**.
-
-Please also check whether your country is included in the list of designated countries under Taiwan's immigration regulations (see the Notes at the bottom of this page). Applicants from designated countries are required to submit a Letter of Guarantee as part of their visa application. Please note that our research group is unable to provide such letters. Therefore, if you are from a designated country, we regret that we cannot consider your application.
+Please also check the Notes at the bottom of this page for additional information. 
 
 ---
 
@@ -118,7 +114,7 @@ Please note that both IIPP and TEEP internships are funded by their respective a
 
 Both the IIPP and TEEP programs at our lab are already closed for the year 2026. If you are interested in an internship, please keep an eye open on the IIPP and TEEP portals. 
 
-Please also check whether your country is included in the list of designated countries under Taiwan's immigration regulations (see the Notes at the bottom of this page). Applicants from designated countries are required to submit a Letter of Guarantee as part of their visa application. Please note that our research group is unable to provide such letters. Therefore, if you are from a designated country, we regret that we cannot consider your application.
+Please also check the Notes at the bottom of this page for additional information. 
 
 ---
 
@@ -140,7 +136,7 @@ Please note that such arrangements are strictly collaborative in nature. We do n
 
 ## Notes
 
-**Applicants from 'designated countries'** Please note that the lab is unable to provide letters of guarantee for applicants from countries classified as "designated countries" under Taiwan’s immigration rules. For details see [https://www.boca.gov.tw/cp-159-249-4162c-2.html](https://www.boca.gov.tw/cp-159-249-4162c-2.html).
+**Applicants from 'designated countries'** Applicants from countries classified as “designated countries” under Taiwan’s immigration rules are required to submit a Letter of Guarantee as part of their visa application. For the list of designated countries see [https://www.boca.gov.tw/cp-159-249-4162c-2.html](https://www.boca.gov.tw/cp-159-249-4162c-2.html). Please note that our lab is unable to provide such letters. Therefore, if you are from a designated country, we regret that we cannot consider your application. 
 
 
 **Please note**: We reserve the right to change the rules listed herein without prior or further notice. 
