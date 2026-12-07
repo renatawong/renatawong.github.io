@@ -114,7 +114,9 @@ For quantum computing projects, you are strongly encouraged to take Introduction
 
 ## Internships
 
-From time to time, we offer internship opportunities through the IIPP and TEEP programs. The IIPP intake opens early each year and typically closes around July. The TEEP intake also opens early in the year, but since it is project-based, there is no strict application deadline. Approval is handled on a project-by-project basis by the PI. 
+From time to time, we offer internship opportunities through the IIPP and TEEP programs:
+1. The International Internship Pilot Program (IIPP) intake opens early each year and typically closes around July. It is funded by Taiwan's National Science and Technology Council (NSTC).
+2. The Taiwan Education Experience Program (TEEP) intake also opens early in the year, but since it is project-based, there is no strict application deadline. Approval is handled on a project-by-project basis by the PI. TEEP is funded by Taiwan's Ministry of Education. 
 
 Most of the internships offered at the lab are in quantum information and require a good understanding of the subject matter. Applicants without the relevant knowledge will not be considered. Please note that the internships at our lab are for graduate students only. 
 
@@ -124,7 +126,7 @@ Most of the internships offered at the lab are in quantum information and requir
 
 <!--The application deadline for the current IIPP intake was 15 July 2026. If you are interested in applying, please watch for the announcement of the next application cycle in early 2027: [https://iipp.stpi.niar.org.tw/mentor/22162](https://iipp.stpi.niar.org.tw/mentor/22162)-->
 
-Please note that both IIPP and TEEP internships are funded by their respective agencies (MOE or NSTC). The lab will not provide additional financial support. You will be responsible for covering your own flight and living expenses. The university offers affordable accommodation at a cost of TWD 520 per week per bed in a quad-room. 
+Interns will receive funding from the respective agencies. The lab will not provide additional financial support. You will be responsible for covering your own flight and living expenses. The university offers affordable accommodation at a cost of TWD 520 per week per bed in a quad-room. 
 
 Both the IIPP and TEEP programs at our lab are already closed for the year 2026. If you are interested in an internship, please keep an eye open on the IIPP and TEEP portals. 
 
