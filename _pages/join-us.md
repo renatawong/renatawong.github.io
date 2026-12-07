@@ -56,10 +56,10 @@ For details about the program and the application process, please visit: [https:
 
 If you are interested in pursuing a PhD in one of our research areas, please contact us to inquire about potential thesis supervision. 
 
-Scholarship opportunities:
+Scholarship opportunities for foreign applicants:
 
 1. CGU Scholarship.
-If you are a foreign applicant and you fit exceptionally well into a current project at the lab, we may be able to offer you the CGU scholarship: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17604](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17604). The portion of the scholarship provided by the advisor will be paid as your RA salary. The total CGU Scholarship amount is NTD 30,000 per month. Scholarship recipients are responsible for covering tuition and fees, accommodation, and other living expenses. 
+If you fit exceptionally well into a current project at the lab, we may be able to offer you the CGU scholarship: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17604](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17604). The portion of the scholarship provided by the advisor will be paid as your RA salary. The total CGU Scholarship amount is NTD 30,000 per month. Scholarship recipients are responsible for covering tuition and fees, accommodation, and other living expenses. 
 
 3. Taiwan Scholarship Program: [https://taiwanscholarship.moe.gov.tw/web/index.aspx](https://taiwanscholarship.moe.gov.tw/web/index.aspx).
 Applications are accepted only for studies beginning in the fall semester. The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, and a waiver of tuition and fees. 
@@ -77,11 +77,11 @@ Please also check whether your country is included in the list of designated cou
 
 If you are interested in joining the lab, you are welcome to apply to the CGU master's program and indicate your interest in working with Prof Wong as your thesis advisor.
 
-Scholarship opportunities:
+Scholarship opportunities for foreign applicants:
 
 1. CGU Scholarship scheme 1: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605). The scholarship consists of a monthly stipend of NTD 6,000, free dormitory accommodation, and a waiver of tuition and fees. 
 
-2. CGU Scholarship scheme 2. If you are a foreign applicant, we may be able to offer you the supervisor-sponsored CGU scholarship (scheme 2): [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605). The part of the stipend that is provided by the advisor will be your RA salary. The scholarship consists of a monthly stipend of NTD 6,000, free dormitory accommodation, and a waiver of tuition and fees. 
+2. CGU Scholarship scheme 2. We may be able to offer you the supervisor-sponsored CGU scholarship (scheme 2): [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605). The part of the stipend that is provided by the advisor will be your RA salary. The scholarship consists of a monthly stipend of NTD 6,000, free dormitory accommodation, and a waiver of tuition and fees. 
 
 3. Taiwan Scholarship Program: [https://taiwanscholarship.moe.gov.tw/web/index.aspx](https://taiwanscholarship.moe.gov.tw/web/index.aspx). Applications are accepted only for studies beginning in the fall semester. The scholarship provides a monthly stipend of NTD 20,000, free dormitory accommodation, and a waiver of tuition and fees. 
 
@@ -106,7 +106,7 @@ For quantum computing projects, you are strongly encouraged to take Introduction
 
 From time to time, we offer internship opportunities through the IIPP and TEEP programs. The IIPP intake opens early each year and typically closes around July. The TEEP intake also opens early in the year, but since it is project-based, there is no strict application deadline. Approval is handled on a project-by-project basis by the PI. 
 
-Most of the internships offered at the lab are in quantum information and require a good understanding of the subject matter. Applicants without the relevant knowledge will not be considered. 
+Most of the internships offered at the lab are in quantum information and require a good understanding of the subject matter. Applicants without the relevant knowledge will not be considered. Please note that the internships at our lab are for graduate students only. 
 
 <!--We currently offer 2 internship opportunities through NSTC's International Internship Pilot Program (IIPP). For details see here: [https://iipp.stpi.niar.org.tw/mentor/22162](https://iipp.stpi.niar.org.tw/mentor/22162). These opportunities are funded by the National Science and Technology Council. --> 
 
@@ -116,7 +116,7 @@ Most of the internships offered at the lab are in quantum information and requir
 
 Please note that both IIPP and TEEP internships are funded by their respective agencies (MOE or NSTC). The lab will not provide additional financial support. You will be responsible for covering your own flight and living expenses. The university offers affordable accommodation at a cost of TWD 520 per week per bed in a quad-room. 
 
-Both the IIPP and TEEP programs at our Lab are already closed for the year 2026. 
+Both the IIPP and TEEP programs at our lab are already closed for the year 2026. If you are interested in an internship, please keep an eye open on the IIPP and TEEP portals. 
 
 Please also check whether your country is included in the list of designated countries under Taiwan's immigration regulations (see the Notes at the bottom of this page). Applicants from designated countries are required to submit a Letter of Guarantee as part of their visa application. Please note that our research group is unable to provide such letters. Therefore, if you are from a designated country, we regret that we cannot consider your application.
 
