@@ -21,7 +21,11 @@ See [https://renatawong.github.io/](https://renatawong.github.io/)
 
 In addition to close mentorship on your undergraduate project or graduate thesis, you will have access to the lab’s resources and equipment (see the Equipment and Resources tabs for details).
 
-All positions are carried out within the Department of Artificial Intelligence, Chang Gung University (CGU), under the supervision of Prof. Renata Wong. When sending your inquiry, please attach your application materials. Email: quantum.lab.cgu@gmail.com
+All positions are carried out within the Department of Artificial Intelligence, Chang Gung University (CGU), under the supervision of Prof. Renata Wong. 
+
+* Before sending your inquiry, please check the department website at [https://www.cgu.edu.tw/ai-en](https://www.cgu.edu.tw/ai-en) for relevant information. 
+
+* When sending an inquiry, please attach your application materials. Email: quantum.lab.cgu@gmail.com
 
 
 **Please note**: Due to the high volume of inquiries we receive, we can only respond to messages that align with our current interests and priorities. If you do not hear from us within two weeks, please understand that we are unable to pursue your request. Thank you for your understanding.
