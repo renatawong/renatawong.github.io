@@ -81,7 +81,7 @@ If you are interested in joining the lab, you are welcome to apply to the CGU ma
 
 Scholarship opportunities for foreign applicants:
 
-1. CGU Scholarship scheme: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605).
+1. CGU Scholarship: [https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605](https://www.cgu.edu.tw/recruit_intl/Contents?nodeId=17605).
 
 2. Taiwan Scholarship Program: [https://taiwanscholarship.moe.gov.tw/web/index.aspx](https://taiwanscholarship.moe.gov.tw/web/index.aspx).
 
