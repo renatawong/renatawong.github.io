@@ -109,7 +109,7 @@ From time to time, we offer internship opportunities through the IIPP and TEEP p
 
 Most of the internships offered at the lab are in quantum information and require a good understanding of the subject matter. Applicants without the relevant knowledge will not be considered. Please note that the internships at our lab are for graduate students only. 
 
-We currently offer 1 internship opportunity through NSTC's International Internship Pilot Program (IIPP). For details see here: [https://iipp.stpi.niar.org.tw/mentor/22162](https://iipp.stpi.niar.org.tw/mentor/22162). This opportunity is funded by the National Science and Technology Council.
+<b>We currently offer 1 internship opportunity through NSTC's International Internship Pilot Program (IIPP). For details see here: [https://iipp.stpi.niar.org.tw/mentor/22162](https://iipp.stpi.niar.org.tw/mentor/22162). This opportunity is funded by the National Science and Technology Council.</b>
 
 <!--We currently offer 1 internship opportunity through the Taiwan Experience Education Program (TEEP), an international internship program administered by the Ministry of Education. See [https://teep.studyintaiwan.org/program/1740](https://teep.studyintaiwan.org/program/1740) for details.-->
 
