@@ -29,11 +29,11 @@ Only students with prior preparation and demonstrated interest in the subject wi
 ---
 
 ## Courses planned for Spring 2027
-- Quantum Machine Learning, every Wednesday 9:00-12:00
-- Advanced AI Programming, every Monday 9:00-12:00
+- Quantum Machine Learning (PhD program course), every Wednesday 9:00-12:00
+- Advanced AI Programming (advanced course), every Monday 9:00-12:00
 
 ## Courses taught in Fall 2026
-- Introduction to Quantum Computing, every Thursday 9:00-12:00. Tutor: Yu-Hao Chen (陳昱澔). TA: Thanh Dat Nguyen
+- Introduction to Quantum Computing (advanced course), every Thursday 9:00-12:00. Tutor: Yu-Hao Chen (陳昱澔). TA: Thanh Dat Nguyen
 - Quantum Information (PhD program course), every Wednesday 9:00-12:00
 
 ## Courses taught in Spring 2026
