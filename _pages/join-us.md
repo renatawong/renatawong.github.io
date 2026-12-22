@@ -109,7 +109,7 @@ From time to time, we offer internship opportunities through the IIPP and TEEP p
 
 Most of the internships offered at the lab are in quantum information and require a good understanding of the subject matter. Applicants without the relevant knowledge will not be considered. Please note that the internships at our lab are for graduate students only. 
 
-<!--We currently offer 2 internship opportunities through NSTC's International Internship Pilot Program (IIPP). For details see here: [https://iipp.stpi.niar.org.tw/mentor/22162](https://iipp.stpi.niar.org.tw/mentor/22162). These opportunities are funded by the National Science and Technology Council. --> 
+We currently offer 1 internship opportunity through NSTC's International Internship Pilot Program (IIPP). For details see here: [https://iipp.stpi.niar.org.tw/mentor/22162](https://iipp.stpi.niar.org.tw/mentor/22162). This opportunity is funded by the National Science and Technology Council.
 
 <!--We currently offer 1 internship opportunity through the Taiwan Experience Education Program (TEEP), an international internship program administered by the Ministry of Education. See [https://teep.studyintaiwan.org/program/1740](https://teep.studyintaiwan.org/program/1740) for details.-->
 
@@ -117,7 +117,7 @@ Most of the internships offered at the lab are in quantum information and requir
 
 Interns will receive funding from the respective agencies. The lab will not provide additional financial support. You will be responsible for covering your own flight and living expenses. The university offers affordable accommodation at a cost of TWD 520 per week per bed in a quad-room. 
 
-Both the IIPP and TEEP programs at our lab are already closed for the year 2026. If you are interested in an internship, please keep an eye open on the IIPP and TEEP portals. 
+
 
 
 
